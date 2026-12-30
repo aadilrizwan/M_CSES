@@ -19,7 +19,7 @@ int main(){
     cout.tie(0);
     VLL fact(maxval);
     fact[0] = 1, fact[1] = 1;
-    for(int i = 2; i<=maxval; i++){
+    for(int i = 2; i<maxval; i++){
         fact[i] = (fact[i-1]*i)%mod;
     }
     ll n,m; cin>>n>>m;

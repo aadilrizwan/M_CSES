@@ -6,7 +6,7 @@ using namespace std;
 #define ll long long
 const int mod = 1e9+7;
 ll exp(ll base, ll pow, ll m = mod){
-    base%=mod;
+    base%=m;
     ll ans = 1 % m;
     while(pow){
         if(pow&1) ans = 1LL*ans*base % m;

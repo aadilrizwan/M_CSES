@@ -9,6 +9,10 @@ int main(){
     cin.tie(0);
     cout.tie(0);
     ll n; cin>>n;
+    if(n == 1){
+        cout << 0;
+        return 0;
+    }
     VLL D(n+1);
     D[1] = 0, D[2] = 1;
     for(ll i = 3 ; i<=n;i++){

@@ -10,7 +10,7 @@ const int mod = 1e9+7;
     cin.tie(0);
     cout.tie(0);
     ll n, x; cin>>n>>x;
-    VLL a(n);
+    VLL a(n+1); // 1-indexed access below requires size n+1
     for(int i = 1; i<=n ;i++) cin>>a[i];
     ll currsum = 0;
     int cnt = 0, l = 1;

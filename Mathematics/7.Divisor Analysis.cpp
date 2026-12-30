@@ -24,8 +24,9 @@ int main(){
     ll divcnt = 1, divsum = 1, divprod =1, divcnt2 = 1;
     for(int i = 0;i<n;i++){
         divcnt = divcnt*(k[i]+1)%mod;
-        divsum = divsum*(exp(p[i],k[i]+1)-1)%mod * exp(p[i]-1,mod-2)%mod;
-        divprod = exp(divprod,k[i]+1)*exp(exp(p[i],(k[i]*(k[i]+1)/2)),divcnt2)%mod;
+        divsum = divsum*((exp(p[i],k[i]+1)-1+mod)%mod)%mod * exp(p[i]-1,mod-2)%mod;
+        ll half_k = (k[i]*(k[i]+1)/2)%(mod-1);
+        divprod = exp(divprod,k[i]+1)*exp(exp(p[i],half_k),divcnt2)%mod;
         divcnt2 = divcnt2*(k[i]+1)%(mod-1);
     }
     cout << divcnt << ' '<< divsum << ' ' << divprod;
