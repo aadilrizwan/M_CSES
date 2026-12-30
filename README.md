@@ -554,3 +554,7 @@ Completed: **30 / 30** | Folder: [`Additional Problems II/`](./Additional%20Prob
 | 28 | 3401 | [Stick Difference](https://cses.fi/problemset/task/3401) | [`Stick Difference.cpp`](./Additional%20Problems%20II/Stick%20Difference.cpp) | Verified |
 | 29 | 1665 | [Coding Company](https://cses.fi/problemset/task/1665) | [`Coding Company.cpp`](./Additional%20Problems%20II/Coding%20Company.cpp) | Verified |
 | 30 | 2402 | [Two Stacks Sorting](https://cses.fi/problemset/task/2402) | [`Two Stacks Sorting.cpp`](./Additional%20Problems%20II/Two%20Stacks%20Sorting.cpp) | Verified |
+
+## License
+
+This repository is licensed under the [MIT License](./LICENSE).
