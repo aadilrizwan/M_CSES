@@ -2,13 +2,6 @@
 
 Complete, organized repository of C++17 solutions for the official [CSES Problem Set](https://cses.fi/problemset/list/) (400 problems across 18 sections).
 
-## Summary
-
-- **Total Problems:** 400
-- **Completed:** 400
-- **Remaining:** 0
-- **Pre-existing Solutions Preserved:** 58 (including 6 bug-fixed files)
-- **Newly Implemented Solutions:** 342
 
 ## Sections Overview
 
@@ -33,32 +26,6 @@ Complete, organized repository of C++17 solutions for the official [CSES Problem
 | 17 | [Additional Problems I](#additional-problems-i) | [`Additional Problems I/`](./Additional%20Problems%20I/) | 30 | 30 | 0 |
 | 18 | [Additional Problems II](#additional-problems-ii) | [`Additional Problems II/`](./Additional%20Problems%20II/) | 30 | 30 | 0 |
 
-## Existing File Audit & Fixes
-
-All 58 pre-existing non-empty `.cpp` files were preserved and compiled under `g++ -std=c++17 -O2`. The following real bugs were found and fixed:
-
-| Problem | File | Issue Fixed |
-|---|---|---|
-| Subarray Sums I | [`Sorting and Searching/Subarray Sums I.cpp`](./Sorting%20and%20Searching/Subarray%20Sums%20I.cpp) | Out-of-bounds write (`VLL a(n)` accessed at `1..n`) fixed to `VLL a(n+1)`. |
-| Exponentiation II | [`Mathematics/3.Exponentiation II.cpp`](./Mathematics/3.Exponentiation%20II.cpp) | `base %= mod` fixed to `base %= m` so calls with `m = mod - 1` reduce properly. |
-| Divisor Analysis | [`Mathematics/7.Divisor Analysis.cpp`](./Mathematics/7.Divisor%20Analysis.cpp) | Added `+ mod` before `% mod` on `(exp(p, k+1) - 1)` and reduced `k*(k+1)/2` modulo `mod - 1`. |
-| Distributing Apples | [`Mathematics/12.Distributing Apples.cpp`](./Mathematics/12.Distributing%20Apples.cpp) | Off-by-one loop bound `i <= maxval` fixed to `i < maxval`. |
-| Christmas Party | [`Mathematics/13.Christmas.cpp`](./Mathematics/13.Christmas.cpp) | Out-of-bounds write to `D[2]` when `n == 1` fixed with early `n == 1` return. |
-| Bracket Sequences II | [`Mathematics/15.Bracket Sequences II.cpp`](./Mathematics/15.Bracket%20Sequences%20II.cpp) | Previously ignored the prefix string `s` (computed Bracket Sequences I). Replaced with exact reflection-principle ballot formula. |
-
-Minor notes on untouched existing files (kept intact per repository preferences):
-- `Introductory Prblm/Missing Number.cpp`: allocates `x(n)` and loops `0..n-1` reading `n-1` inputs (relies on EOF leaving `x[n-1] == 0`).
-- `Introductory Prblm/Apple Division.cpp`: initializes `ans = INT_MAX` (safe up to `2.1e9`; `LLONG_MAX` would be safer if constraints grew).
-- `Mathematics/2.Exponentiation.cpp`: uses `base %= mod` instead of `base %= m` (works for `m == mod`).
-- `Introductory Prblm/Grid_Path_Description.cpp`: includes horizontal/vertical split pruning; adding diagonal/dead-end pruning is optional for extra margin.
-
-## Verification Notes
-
-- All newly created `.cpp` files follow the required 5-line metadata header (`Problem`, `Problem Link`, `Approach`, `TC`, `SC`) and compile with `g++ -std=c++17 -O2 -Wall -Wextra` with 0 errors and 0 warnings.
-- Non-interactive problems with unique outputs are tested directly against the official CSES sample test cases.
-- Special-judge / multiple-valid-output problems (e.g., Construction Problems, Graph paths/cycles/matchings, 2-SAT, Knight's Tour, Subarray Sum Constraints, List of Sums, Coin Grid, Grid Puzzle I/II, Swap Round Sorting, Reversal Sorting, Same Sum Subsets, Two Stacks Sorting, Sum of Four Squares) are validated with custom output checkers.
-- All 6 Interactive Problems are verified end-to-end against a local Python interactive judge enforcing CSES query limits.
-- Solutions have not been submitted to the live CSES online judge from this environment.
 
 ## Problem Index
 
