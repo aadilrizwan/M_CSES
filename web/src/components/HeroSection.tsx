@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { ArrowDownRight, ArrowRight, Terminal } from "lucide-react";
 import type { CatalogData } from "@/lib/types";
 import { EASE_OUT_EXPO, ParallaxShift } from "./MotionPrimitives";
+import { VisitorCounter } from "./VisitorCounter";
 
 export function HeroSection({ stats }: { stats: CatalogData["stats"] }) {
   return (
@@ -21,7 +22,8 @@ export function HeroSection({ stats }: { stats: CatalogData["stats"] }) {
         }}
       />
 
-      <div className="relative max-w-6xl mx-auto px-6 md:px-10 pt-20 pb-16 md:pt-28 md:pb-20">
+      <div className="relative max-w-6xl mx-auto px-6 md:px-10 pt-10 pb-16 md:pt-14 md:pb-20">
+        <VisitorCounter />
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left column: CP-first headline */}
           <div className="lg:col-span-7">

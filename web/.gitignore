@@ -13,4 +13,7 @@
 # misc
 .DS_Store
 *.log
-.env*.local
+# env files (never commit secrets)
+.env
+.env.*
+!.env.example
