@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg: #fafafa;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f2f2f3;
+  --fg: #111113;
+  --fg-muted: #64646c;
+  --fg-subtle: #8b8b93;
+  --border: rgba(17, 17, 19, 0.09);
+  --border-strong: rgba(17, 17, 19, 0.16);
+  --accent: #0f766e;
+  --accent-soft: rgba(15, 118, 110, 0.09);
+  --emerald: #10b981;
+  --amber: #d97706;
+  --amber-soft: rgba(217, 119, 6, 0.1);
+  --dot-color: rgba(17, 17, 19, 0.08);
+
+  --code-bg: #f6f6f7;
+  --code-fg: #1f2328;
+  --code-line: #9a9aa2;
+  --code-kw: #8250df;
+  --code-type: #0550ae;
+  --code-str: #0a7a4f;
+  --code-num: #b45309;
+  --code-com: #7d8590;
+  --code-pp: #cf222e;
+  --code-fn: #116329;
+}
+
+.dark {
+  --bg: #09090b;
+  --bg-elevated: #111114;
+  --bg-subtle: #18181c;
+  --fg: #f4f4f5;
+  --fg-muted: #9a9aa3;
+  --fg-subtle: #6e6e77;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.17);
+  --accent: #2dd4bf;
+  --accent-soft: rgba(45, 212, 191, 0.1);
+  --emerald: #34d399;
+  --amber: #fbbf24;
+  --amber-soft: rgba(251, 191, 36, 0.12);
+  --dot-color: rgba(255, 255, 255, 0.06);
+
+  --code-bg: #0d0d10;
+  --code-fg: #e4e4e7;
+  --code-line: #52525b;
+  --code-kw: #c084fc;
+  --code-type: #60a5fa;
+  --code-str: #34d399;
+  --code-num: #fbbf24;
+  --code-com: #6b7280;
+  --code-pp: #f87171;
+  --code-fn: #67e8f9;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Subtle architectural dot grid for hero */
+.dot-grid {
+  background-image: radial-gradient(var(--dot-color) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Token classes */
+.tok-plain { color: var(--code-fg); }
+.tok-comment { color: var(--code-com); font-style: italic; }
+.tok-string { color: var(--code-str); }
+.tok-number { color: var(--code-num); }
+.tok-keyword { color: var(--code-kw); }
+.tok-type { color: var(--code-type); }
+.tok-preprocessor { color: var(--code-pp); }
+.tok-func { color: var(--code-fn); }
+
+/* Thin minimalist scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--fg-subtle);
+}
+
+/* Reduced flash selection */
+::selection {
+  background: var(--accent-soft);
+  color: var(--fg);
+}
