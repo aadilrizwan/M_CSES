@@ -5,11 +5,11 @@ Complete, organized repository of C++17 solutions for the official [CSES Problem
 
 ## Sections Overview
 
-| # | Section | Folder | Completed | Total | Remaining |
-|---:|---|---|---:|---:|---:|
-| 1 | [Introductory Problems](#introductory-problems) | [`Introductory Prblm/`](./Introductory%20Prblm/) | 24 | 24 | 0 |
-| 2 | [Sorting and Searching](#sorting-and-searching) | [`Sorting and Searching/`](./Sorting%20and%20Searching/) | 35 | 35 | 0 |
-| 3 | [Dynamic Programming](#dynamic-programming) | [`DP/`](./DP/) | 23 | 23 | 0 |
+| # | Section | Folder | Completed |
+|---:|---|---|---:|
+| 1 | [Introductory Problems](#introductory-problems) | [`Introductory Prblm/`](./Introductory%20Prblm/) | 24 | 24 |
+| 2 | [Sorting and Searching](#sorting-and-searching) | [`Sorting and Searching/`](./Sorting%20and%20Searching/) | 35 | 35 |
+| 3 | [Dynamic Programming](#dynamic-programming) | [`DP/`](./DP/) | 23 | 23 |
 | 4 | [Graph Algorithms](#graph-algorithms) | [`Graph Algo/`](./Graph%20Algo/) | 36 | 36 | 0 |
 | 5 | [Range Queries](#range-queries) | [`Range Queries/`](./Range%20Queries/) | 25 | 25 | 0 |
 | 6 | [Tree Algorithms](#tree-algorithms) | [`Tree Algo/`](./Tree%20Algo/) | 16 | 16 | 0 |
@@ -33,8 +33,8 @@ Complete, organized repository of C++17 solutions for the official [CSES Problem
 
 Completed: **24 / 24** | Folder: [`Introductory Prblm/`](./Introductory%20Prblm/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 1068 | [Weird Algorithm](https://cses.fi/problemset/task/1068) | [`Weird Algorithm.cpp`](./Introductory%20Prblm/Weird%20Algorithm.cpp) | Existing (Compiled) |
 | 2 | 1083 | [Missing Number](https://cses.fi/problemset/task/1083) | [`Missing Number.cpp`](./Introductory%20Prblm/Missing%20Number.cpp) | Existing (Compiled) |
 | 3 | 1069 | [Repetitions](https://cses.fi/problemset/task/1069) | [`Repetitions.cpp`](./Introductory%20Prblm/Repetitions.cpp) | Existing (Compiled) |
@@ -64,8 +64,8 @@ Completed: **24 / 24** | Folder: [`Introductory Prblm/`](./Introductory%20Prblm/
 
 Completed: **35 / 35** | Folder: [`Sorting and Searching/`](./Sorting%20and%20Searching/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 1621 | [Distinct Numbers](https://cses.fi/problemset/task/1621) | [`Distinct Numbers.cpp`](./Sorting%20and%20Searching/Distinct%20Numbers.cpp) | Existing (Compiled) |
 | 2 | 1084 | [Apartments](https://cses.fi/problemset/task/1084) | [`Apartments.cpp`](./Sorting%20and%20Searching/Apartments.cpp) | Existing (Compiled) |
 | 3 | 1090 | [Ferris Wheel](https://cses.fi/problemset/task/1090) | [`Ferris wheel.cpp`](./Sorting%20and%20Searching/Ferris%20wheel.cpp) | Existing (Compiled) |
@@ -106,8 +106,8 @@ Completed: **35 / 35** | Folder: [`Sorting and Searching/`](./Sorting%20and%20Se
 
 Completed: **23 / 23** | Folder: [`DP/`](./DP/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 1633 | [Dice Combinations](https://cses.fi/problemset/task/1633) | [`Dice Combinations.cpp`](./DP/Dice%20Combinations.cpp) | Existing (Compiled) |
 | 2 | 1634 | [Minimizing Coins](https://cses.fi/problemset/task/1634) | [`Minimizing Coins.cpp`](./DP/Minimizing%20Coins.cpp) | Existing (Compiled) |
 | 3 | 1635 | [Coin Combinations I](https://cses.fi/problemset/task/1635) | [`Coin Combinations I.cpp`](./DP/Coin%20Combinations%20I.cpp) | Existing (Compiled) |
@@ -136,8 +136,8 @@ Completed: **23 / 23** | Folder: [`DP/`](./DP/)
 
 Completed: **36 / 36** | Folder: [`Graph Algo/`](./Graph%20Algo/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 1192 | [Counting Rooms](https://cses.fi/problemset/task/1192) | [`Counting Rooms.cpp`](./Graph%20Algo/Counting%20Rooms.cpp) | Verified |
 | 2 | 1193 | [Labyrinth](https://cses.fi/problemset/task/1193) | [`Labyrinth.cpp`](./Graph%20Algo/Labyrinth.cpp) | Verified |
 | 3 | 1666 | [Building Roads](https://cses.fi/problemset/task/1666) | [`Building Roads.cpp`](./Graph%20Algo/Building%20Roads.cpp) | Verified |
@@ -179,8 +179,8 @@ Completed: **36 / 36** | Folder: [`Graph Algo/`](./Graph%20Algo/)
 
 Completed: **25 / 25** | Folder: [`Range Queries/`](./Range%20Queries/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 1646 | [Static Range Sum Queries](https://cses.fi/problemset/task/1646) | [`Static Range Sum Queries.cpp`](./Range%20Queries/Static%20Range%20Sum%20Queries.cpp) | Verified |
 | 2 | 1647 | [Static Range Minimum Queries](https://cses.fi/problemset/task/1647) | [`Static Range Minimum Queries.cpp`](./Range%20Queries/Static%20Range%20Minimum%20Queries.cpp) | Verified |
 | 3 | 1648 | [Dynamic Range Sum Queries](https://cses.fi/problemset/task/1648) | [`Dynamic Range Sum Queries.cpp`](./Range%20Queries/Dynamic%20Range%20Sum%20Queries.cpp) | Verified |
@@ -211,8 +211,8 @@ Completed: **25 / 25** | Folder: [`Range Queries/`](./Range%20Queries/)
 
 Completed: **16 / 16** | Folder: [`Tree Algo/`](./Tree%20Algo/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 1674 | [Subordinates](https://cses.fi/problemset/task/1674) | [`Subordinates.cpp`](./Tree%20Algo/Subordinates.cpp) | Verified |
 | 2 | 1130 | [Tree Matching](https://cses.fi/problemset/task/1130) | [`Tree Matching.cpp`](./Tree%20Algo/Tree%20Matching.cpp) | Verified |
 | 3 | 1131 | [Tree Diameter](https://cses.fi/problemset/task/1131) | [`Tree Diameter.cpp`](./Tree%20Algo/Tree%20Diameter.cpp) | Verified |
@@ -234,8 +234,8 @@ Completed: **16 / 16** | Folder: [`Tree Algo/`](./Tree%20Algo/)
 
 Completed: **37 / 37** | Folder: [`Mathematics/`](./Mathematics/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 2164 | [Josephus Queries](https://cses.fi/problemset/task/2164) | [`1.Josephus Queries.cpp`](./Mathematics/1.Josephus%20Queries.cpp) | Existing (Compiled) |
 | 2 | 1095 | [Exponentiation](https://cses.fi/problemset/task/1095) | [`2.Exponentiation.cpp`](./Mathematics/2.Exponentiation.cpp) | Existing (Compiled) |
 | 3 | 1712 | [Exponentiation II](https://cses.fi/problemset/task/1712) | [`3.Exponentiation II.cpp`](./Mathematics/3.Exponentiation%20II.cpp) | Fixed & Verified |
@@ -278,8 +278,8 @@ Completed: **37 / 37** | Folder: [`Mathematics/`](./Mathematics/)
 
 Completed: **21 / 21** | Folder: [`String Algorithms/`](./String%20Algorithms/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 1731 | [Word Combinations](https://cses.fi/problemset/task/1731) | [`Word Combinations.cpp`](./String%20Algorithms/Word%20Combinations.cpp) | Verified |
 | 2 | 1753 | [String Matching](https://cses.fi/problemset/task/1753) | [`String Matching.cpp`](./String%20Algorithms/String%20Matching.cpp) | Verified |
 | 3 | 1732 | [Finding Borders](https://cses.fi/problemset/task/1732) | [`Finding Borders.cpp`](./String%20Algorithms/Finding%20Borders.cpp) | Verified |
@@ -306,8 +306,8 @@ Completed: **21 / 21** | Folder: [`String Algorithms/`](./String%20Algorithms/)
 
 Completed: **16 / 16** | Folder: [`Geometry/`](./Geometry/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 2189 | [Point Location Test](https://cses.fi/problemset/task/2189) | [`Point Location Test.cpp`](./Geometry/Point%20Location%20Test.cpp) | Verified |
 | 2 | 2190 | [Line Segment Intersection](https://cses.fi/problemset/task/2190) | [`Line Segment Intersection.cpp`](./Geometry/Line%20Segment%20Intersection.cpp) | Verified |
 | 3 | 2191 | [Polygon Area](https://cses.fi/problemset/task/2191) | [`Polygon Area.cpp`](./Geometry/Polygon%20Area.cpp) | Verified |
@@ -329,8 +329,8 @@ Completed: **16 / 16** | Folder: [`Geometry/`](./Geometry/)
 
 Completed: **25 / 25** | Folder: [`Advanced Techniques/`](./Advanced%20Techniques/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 1628 | [Meet in the Middle](https://cses.fi/problemset/task/1628) | [`Meet in the Middle.cpp`](./Advanced%20Techniques/Meet%20in%20the%20Middle.cpp) | Verified |
 | 2 | 2136 | [Hamming Distance](https://cses.fi/problemset/task/2136) | [`Hamming Distance.cpp`](./Advanced%20Techniques/Hamming%20Distance.cpp) | Verified |
 | 3 | 3360 | [Corner Subgrid Check](https://cses.fi/problemset/task/3360) | [`Corner Subgrid Check.cpp`](./Advanced%20Techniques/Corner%20Subgrid%20Check.cpp) | Verified |
@@ -361,8 +361,8 @@ Completed: **25 / 25** | Folder: [`Advanced Techniques/`](./Advanced%20Technique
 
 Completed: **11 / 11** | Folder: [`Sliding Window Problems/`](./Sliding%20Window%20Problems/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 3220 | [Sliding Window Sum](https://cses.fi/problemset/task/3220) | [`Sliding Window Sum.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Sum.cpp) | Verified |
 | 2 | 3221 | [Sliding Window Minimum](https://cses.fi/problemset/task/3221) | [`Sliding Window Minimum.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Minimum.cpp) | Verified |
 | 3 | 3426 | [Sliding Window Xor](https://cses.fi/problemset/task/3426) | [`Sliding Window Xor.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Xor.cpp) | Verified |
@@ -379,8 +379,8 @@ Completed: **11 / 11** | Folder: [`Sliding Window Problems/`](./Sliding%20Window
 
 Completed: **6 / 6** | Folder: [`Interactive Problems/`](./Interactive%20Problems/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 3112 | [Hidden Integer](https://cses.fi/problemset/task/3112) | [`Hidden Integer.cpp`](./Interactive%20Problems/Hidden%20Integer.cpp) | Verified (Interactive Judge) |
 | 2 | 3139 | [Hidden Permutation](https://cses.fi/problemset/task/3139) | [`Hidden Permutation.cpp`](./Interactive%20Problems/Hidden%20Permutation.cpp) | Verified (Interactive Judge) |
 | 3 | 3305 | [K-th Highest Score](https://cses.fi/problemset/task/3305) | [`K-th Highest Score.cpp`](./Interactive%20Problems/K-th%20Highest%20Score.cpp) | Verified (Interactive Judge) |
@@ -392,8 +392,8 @@ Completed: **6 / 6** | Folder: [`Interactive Problems/`](./Interactive%20Problem
 
 Completed: **11 / 11** | Folder: [`Bitwise Operations/`](./Bitwise%20Operations/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 1146 | [Counting Bits](https://cses.fi/problemset/task/1146) | [`Counting Bits.cpp`](./Bitwise%20Operations/Counting%20Bits.cpp) | Verified |
 | 2 | 1655 | [Maximum Xor Subarray](https://cses.fi/problemset/task/1655) | [`Maximum Xor Subarray.cpp`](./Bitwise%20Operations/Maximum%20Xor%20Subarray.cpp) | Verified |
 | 3 | 3191 | [Maximum Xor Subset](https://cses.fi/problemset/task/3191) | [`Maximum Xor Subset.cpp`](./Bitwise%20Operations/Maximum%20Xor%20Subset.cpp) | Verified |
@@ -410,8 +410,8 @@ Completed: **11 / 11** | Folder: [`Bitwise Operations/`](./Bitwise%20Operations/
 
 Completed: **8 / 8** | Folder: [`Construction Problems/`](./Construction%20Problems/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 2214 | [Inverse Inversions](https://cses.fi/problemset/task/2214) | [`Inverse Inversions.cpp`](./Construction%20Problems/Inverse%20Inversions.cpp) | Verified |
 | 2 | 2215 | [Monotone Subsequences](https://cses.fi/problemset/task/2215) | [`Monotone Subsequences.cpp`](./Construction%20Problems/Monotone%20Subsequences.cpp) | Verified |
 | 3 | 3422 | [Third Permutation](https://cses.fi/problemset/task/3422) | [`Third Permutation.cpp`](./Construction%20Problems/Third%20Permutation.cpp) | Verified |
@@ -425,8 +425,8 @@ Completed: **8 / 8** | Folder: [`Construction Problems/`](./Construction%20Probl
 
 Completed: **28 / 28** | Folder: [`Advanced Graph Problems/`](./Advanced%20Graph%20Problems/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 3303 | [Nearest Shops](https://cses.fi/problemset/task/3303) | [`Nearest Shops.cpp`](./Advanced%20Graph%20Problems/Nearest%20Shops.cpp) | Verified |
 | 2 | 1134 | [Prüfer Code](https://cses.fi/problemset/task/1134) | [`Prufer Code.cpp`](./Advanced%20Graph%20Problems/Prufer%20Code.cpp) | Verified |
 | 3 | 1702 | [Tree Traversals](https://cses.fi/problemset/task/1702) | [`Tree Traversals.cpp`](./Advanced%20Graph%20Problems/Tree%20Traversals.cpp) | Verified |
@@ -460,8 +460,8 @@ Completed: **28 / 28** | Folder: [`Advanced Graph Problems/`](./Advanced%20Graph
 
 Completed: **18 / 18** | Folder: [`Counting Problems/`](./Counting%20Problems/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 3413 | [Filled Subgrid Count I](https://cses.fi/problemset/task/3413) | [`Filled Subgrid Count I.cpp`](./Counting%20Problems/Filled%20Subgrid%20Count%20I.cpp) | Verified |
 | 2 | 3414 | [Filled Subgrid Count II](https://cses.fi/problemset/task/3414) | [`Filled Subgrid Count II.cpp`](./Counting%20Problems/Filled%20Subgrid%20Count%20II.cpp) | Verified |
 | 3 | 3415 | [All Letter Subgrid Count I](https://cses.fi/problemset/task/3415) | [`All Letter Subgrid Count I.cpp`](./Counting%20Problems/All%20Letter%20Subgrid%20Count%20I.cpp) | Verified |
@@ -485,8 +485,8 @@ Completed: **18 / 18** | Folder: [`Counting Problems/`](./Counting%20Problems/)
 
 Completed: **30 / 30** | Folder: [`Additional Problems I/`](./Additional%20Problems%20I/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 1087 | [Shortest Subsequence](https://cses.fi/problemset/task/1087) | [`Shortest Subsequence.cpp`](./Additional%20Problems%20I/Shortest%20Subsequence.cpp) | Verified |
 | 2 | 3150 | [Distinct Values Sum](https://cses.fi/problemset/task/3150) | [`Distinct Values Sum.cpp`](./Additional%20Problems%20I/Distinct%20Values%20Sum.cpp) | Verified |
 | 3 | 3190 | [Distinct Values Splits](https://cses.fi/problemset/task/3190) | [`Distinct Values Splits.cpp`](./Additional%20Problems%20I/Distinct%20Values%20Splits.cpp) | Verified |
@@ -522,8 +522,8 @@ Completed: **30 / 30** | Folder: [`Additional Problems I/`](./Additional%20Probl
 
 Completed: **30 / 30** | Folder: [`Additional Problems II/`](./Additional%20Problems%20II/)
 
-| # | ID | Problem | Solution | Status |
-|---:|---:|---|---|---|
+| # | ID | Problem | Solution |
+|---:|---:|---|---|
 | 1 | 3215 | [Bouncing Ball Steps](https://cses.fi/problemset/task/3215) | [`Bouncing Ball Steps.cpp`](./Additional%20Problems%20II/Bouncing%20Ball%20Steps.cpp) | Verified |
 | 2 | 3216 | [Bouncing Ball Cycle](https://cses.fi/problemset/task/3216) | [`Bouncing Ball Cycle.cpp`](./Additional%20Problems%20II/Bouncing%20Ball%20Cycle.cpp) | Verified |
 | 3 | 3218 | [Knight Moves Queries](https://cses.fi/problemset/task/3218) | [`Knight Moves Queries.cpp`](./Additional%20Problems%20II/Knight%20Moves%20Queries.cpp) | Verified |
